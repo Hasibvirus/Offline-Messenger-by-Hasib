@@ -1,0 +1,6 @@
+{
+  "name": "Offline Messenger",
+  "description": "Zero-internet peer-to-peer offline communication app for Android using Google Nearby Connections, local Wi-Fi/Hotspot, Bluetooth, Walkie-Talkie voice streaming, encrypted private/group chats, file sharing, polls, and SOS alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

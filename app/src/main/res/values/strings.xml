@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Offline Messenger</string>
+    <string name="app_tagline">Zero-Internet Peer-to-Peer Field Comms</string>
+
+    <!-- Navigation & Dashboard -->
+    <string name="nav_home">Dashboard</string>
+    <string name="nav_nearby">Nearby</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_walkie">Walkie</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard Cards -->
+    <string name="card_nearby_devices">Nearby Devices</string>
+    <string name="card_private_chats">Private Chats</string>
+    <string name="card_my_groups">My Groups</string>
+    <string name="card_walkie_talkie">Walkie-Talkie</string>
+    <string name="card_file_sharing">File Sharing</string>
+    <string name="card_emergency_sos">Emergency SOS</string>
+    <string name="card_polls">Group Polls</string>
+    <string name="card_history">Message History</string>
+    <string name="card_voice_messages">Voice Notes</string>
+
+    <!-- Connectivity & Status -->
+    <string name="status_offline_ready">Offline P2P Ready</string>
+    <string name="status_no_nearby_connection">No nearby peers connected. Turn on Wi-Fi, Hotspot, or Bluetooth to discover nearby devices.</string>
+    <string name="status_advertising">Advertising</string>
+    <string name="status_discovering">Scanning</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting</string>
+
+    <!-- Actions -->
+    <string name="action_continue">Continue</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="action_save_profile">Save Profile</string>
+    <string name="action_create_private_room">Create Private Room</string>
+    <string name="action_join_room">Join with Code</string>
+    <string name="action_create_group">Create Group</string>
+    <string name="action_join_group">Join Group</string>
+    <string name="action_scan_qr">Scan QR Code</string>
+    <string name="action_send">Send</string>
+    <string name="action_accept">Accept</string>
+    <string name="action_reject">Reject</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_leave">Leave</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close_poll">Close Poll</string>
+    <string name="action_resolve_sos">Mark Resolved</string>
+
+    <!-- SOS Disclaimer -->
+    <string name="sos_disclaimer">Broadcasts an alert only to connected nearby Offline Messenger peers. Does NOT contact emergency services (911/999) or share GPS location.</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_mesh_name">Offline Mesh Session</string>
+    <string name="channel_mesh_desc">Keeps nearby peer-to-peer connections and Walkie-Talkie active.</string>
+    <string name="channel_sos_name">Emergency SOS Alerts</string>
+    <string name="channel_sos_desc">High-priority alerts from nearby group members.</string>
+    <string name="channel_messages_name">Offline Messages</string>
+    <string name="channel_messages_desc">Notifications for incoming private and group messages.</string>
+</resources>

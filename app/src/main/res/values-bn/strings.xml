@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">অফলাইন মেসেঞ্জার</string>
+    <string name="app_tagline">ইন্টারনেট ছাড়াই পিয়ার-টু-পিয়ার যোগাযোগ</string>
+
+    <!-- Navigation & Dashboard -->
+    <string name="nav_home">ড্যাশবোর্ড</string>
+    <string name="nav_nearby">নিকটবর্তী</string>
+    <string name="nav_chats">চ্যাট</string>
+    <string name="nav_walkie">ওয়াকি-টকি</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Dashboard Cards -->
+    <string name="card_nearby_devices">নিকটবর্তী ডিভাইস</string>
+    <string name="card_private_chats">প্রাইভেট চ্যাট</string>
+    <string name="card_my_groups">আমার গ্রুপ</string>
+    <string name="card_walkie_talkie">ওয়াকি-টকি</string>
+    <string name="card_file_sharing">ফাইল শেয়ারিং</string>
+    <string name="card_emergency_sos">জরুরি SOS</string>
+    <string name="card_polls">গ্রুপ পোল</string>
+    <string name="card_history">মেসেজ হিস্ট্রি</string>
+    <string name="card_voice_messages">ভয়েস মেসেজ</string>
+
+    <!-- Connectivity & Status -->
+    <string name="status_offline_ready">অফলাইন P2P প্রস্তুত</string>
+    <string name="status_no_nearby_connection">কোনো নিকটবর্তী ডিভাইস যুক্ত নেই। আশেপাশের ডিভাইস খুঁজতে ওয়াই-ফাই, হটস্পট বা ব্লুটুথ চালু করুন।</string>
+    <string name="status_advertising">দৃশ্যমান</string>
+    <string name="status_discovering">অনুসন্ধান চলছে</string>
+    <string name="status_connected">যুক্ত</string>
+    <string name="status_disconnected">বিচ্ছিন্ন</string>
+    <string name="status_connecting">যুক্ত হচ্ছে</string>
+
+    <!-- Actions -->
+    <string name="action_continue">এগিয়ে যান</string>
+    <string name="action_get_started">শুরু করুন</string>
+    <string name="action_save_profile">প্রোফাইল সংরক্ষণ</string>
+    <string name="action_create_private_room">প্রাইভেট রুম তৈরি</string>
+    <string name="action_join_room">কোড দিয়ে যোগ দিন</string>
+    <string name="action_create_group">গ্রুপ তৈরি করুন</string>
+    <string name="action_join_group">গ্রুপে যোগ দিন</string>
+    <string name="action_scan_qr">QR কোড স্ক্যান</string>
+    <string name="action_send">পাঠান</string>
+    <string name="action_accept">গ্রহণ করুন</string>
+    <string name="action_reject">প্রত্যাখ্যান</string>
+    <string name="action_retry">পুনরায় চেষ্টা</string>
+    <string name="action_leave">ছেড়ে দিন</string>
+    <string name="action_delete">মুছে ফেলুন</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_close_poll">পোল বন্ধ করুন</string>
+    <string name="action_resolve_sos">সমাধান চিহ্নিত করুন</string>
+
+    <!-- SOS Disclaimer -->
+    <string name="sos_disclaimer">শুধুমাত্র যুক্ত থাকা নিকটবর্তী অফলাইন মেসেঞ্জার সদস্যদের কাছে সতর্কবার্তা পাঠায়। এটি জরুরি সেবায় (৯৯৯/৯১১) কল করে না বা GPS অবস্থান শেয়ার করে না।</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_mesh_name">অফলাইন মেশ সেশন</string>
+    <string name="channel_mesh_desc">নিকটবর্তী পিয়ার-টু-পিয়ার সংযোগ ও ওয়াকি-টকি সচল রাখে।</string>
+    <string name="channel_sos_name">জরুরি SOS সতর্কতা</string>
+    <string name="channel_sos_desc">নিকটবর্তী গ্রুপ সদস্যদের কাছ থেকে জরুরি সতর্কবার্তা।</string>
+    <string name="channel_messages_name">অফলাইন মেসেজ</string>
+    <string name="channel_messages_desc">আগত প্রাইভেট ও গ্রুপ মেসেজের বিজ্ঞপ্তি।</string>
+</resources>

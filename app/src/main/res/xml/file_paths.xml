@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="shared_files" path="shared_files/" />
+    <files-path name="voice_notes" path="voice_notes/" />
+    <files-path name="avatars" path="avatars/" />
+    <cache-path name="temp_cache" path="/" />
+</paths>
